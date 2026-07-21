@@ -1,7 +1,7 @@
-import { Link } from "react-router-dom";
 import { Play, BarChart3, Bell, CheckCircle2 } from "lucide-react";
 import { FileText, Calendar, Users } from "lucide-react";
-import pic from "../assets/header-pic.png";
+
+import { pic } from "../assets/pics.js";
 
 const companies = ["Google", "NETFLIX", "airbnb", "amazon", "facebook", "Grab"];
 
@@ -32,7 +32,10 @@ const features = [
 export default function Hero() {
   return (
     <>
-      <section className="relative bg-[#FFF3E4] overflow-hidden  px-10  md:px-16 lg:px-25 pt-10 pb-10 rounded-b-[50%_80px]">
+      <section
+        className="relative bg-[#FFF3E4] overflow-hidden  px-10  md:px-16 lg:px-25 pt-10 pb-10 rounded-b-[50%_80px] "
+        id="hero"
+      >
         <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 items-center gap-10">
           {/* Left - Text content */}
           <div className="max-w-2xl lg:pt-0 pt-25">
@@ -49,12 +52,12 @@ export default function Hero() {
             </p>
 
             <div className="flex items-center gap-6 flex-wrap">
-              <Link
-                to="/signup"
+              <a
+                href="#signup"
                 className="inline-flex items-center justify-center px-7 py-3.5 rounded-full bg-[#F48C06] text-white font-semibold text-sm hover:bg-[#EA580C] transition shadow-md shadow-orange-200"
               >
                 Join for Free
-              </Link>
+              </a>
               <button className="inline-flex items-center gap-3 text-sm font-semibold text-[#1E1B4B] group">
                 <span className="w-11 h-11 flex items-center justify-center rounded-full bg-white shadow-md group-hover:shadow-lg transition">
                   <Play

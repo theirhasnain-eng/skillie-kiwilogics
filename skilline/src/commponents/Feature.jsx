@@ -1,10 +1,13 @@
 import { Grid2x2, Blocks, Users, Play } from "lucide-react";
 import { X, Check, Send } from "lucide-react";
-import teacher from "../assets/pics/teacher.png";
-import venice from "../assets/pics/venice.png";
-import discussion from "../assets/pics/discussion.png";
-import tools from "../assets/pics/tool.png";
-import classroom from "../assets/pics/classroom.png";
+
+import {
+  teacher,
+  venice,
+  discussion,
+  tools,
+  classroomImg,
+} from "../assets/pics.js";
 
 /* ------------------------------------------------------------------ */
 /*  Shared layout tokens — reused on every section below so everything
@@ -33,13 +36,13 @@ const bullets = [
   },
 ];
 
-export default function FeaturesUI() {
+export default function Feature() {
   return (
     <>
       {/* ============================================================ */}
       {/*  SECTION 1 — "Our Features" intro + classroom image + bullets */}
       {/* ============================================================ */}
-      <section className={`bg-white ${SECTION_PADDING}`}>
+      <section className={`bg-white ${SECTION_PADDING} `} id="features">
         {/* Section heading */}
         <div className="text-center mb-16 sm:mb-20">
           <h2 className="text-2xl sm:text-3xl font-bold mb-3">
@@ -64,7 +67,7 @@ export default function FeaturesUI() {
 
             <div className="relative rounded-2xl overflow-hidden z-10">
               <img
-                src={classroom}
+                src={classroomImg}
                 alt="Teacher and students in a classroom"
                 className="w-full h-[240px] sm:h-[280px] lg:h-[300px] object-fill"
               />
@@ -72,8 +75,8 @@ export default function FeaturesUI() {
           </div>
 
           {/* Right — heading + bullet list */}
-          <div className="relative w-full">
-            <h3 className="text-2xl sm:text-3xl w-100 font-bold leading-snug mb-8">
+          <div className="relative w-full text-center md:text-left">
+            <h3 className="text-2xl sm:text-3xl font-bold leading-snug mb-8">
               <span className="text-[#2F327D]">A </span>
               <span className="text-[#F48C06]">user interface</span>{" "}
               <span className="text-[#2F327D]">designed for the classroom</span>
@@ -81,11 +84,11 @@ export default function FeaturesUI() {
 
             <div className="space-y-6">
               {bullets.map(({ icon: Icon, iconColor, text }, i) => (
-                <div key={i} className="flex items-start gap-4">
+                <div key={i} className="flex items-start gap-4 text-left">
                   <div className="w-9 h-9 rounded-full bg-white shadow-md flex items-center justify-center flex-shrink-0">
                     <Icon size={16} className={iconColor} />
                   </div>
-                  <p className="text-sm sm:text-base w-100 text-[#8B8B9F] leading-relaxed ">
+                  <p className="text-sm sm:text-base text-[#8B8B9F] leading-relaxed">
                     {text}
                   </p>
                 </div>
@@ -103,17 +106,18 @@ export default function FeaturesUI() {
           {/* --- Row 1: Tools For Teachers And Learners --- */}
           <div className={ROW}>
             {/* Left — text */}
-            <div className="w-full text-center sm:text-center md:text-left">
-              <h3 className="text-3xl sm:text-3xl font-bold leading-snug mb-5 ">
+            <div className="w-full text-center md:text-left">
+              <h3 className="text-3xl sm:text-3xl font-bold leading-snug mb-5">
                 <span className="text-[#F48C06]">Tools</span>{" "}
                 <span className="text-[#2F327D]">For Teachers</span>
                 <br className="hidden sm:block" />
                 <span className="text-[#2F327D]"> And Learners</span>
               </h3>
-              <p className="text-[#8B8B9F] text-sm sm:text-base w-90 leading-relaxed  ">
-                Class has a dynamic set of teaching tools built to be deployed
-                and used during class. Teachers can handout assignments in
-                real-time for students to complete and submit.
+              <p className="text-[#8B8B9F] text-sm sm:text-base leading-relaxed">
+                Class has a dynamic set of teaching tools built to
+                <br /> be deployed and used during class. Teachers can <br />{" "}
+                handout assignments in real-time for students to <br /> complete
+                and submit.
               </p>
             </div>
 
@@ -140,17 +144,17 @@ export default function FeaturesUI() {
             </div>
 
             {/* Right — text */}
-            <div className="w-full text-center md:text-left sm:text-cente">
+            <div className="w-full text-center md:text-left">
               <h3 className="text-2xl sm:text-3xl font-bold leading-snug mb-5">
                 <span className="text-[#2F327D]">Assessments, </span>
                 <br className="hidden sm:block" />
                 <span className="text-[#F48C06]">Quizzes</span>{" "}
                 <span className="text-[#2F327D]">, Tests</span>
               </h3>
-              <p className="text-[#8B8B9F] text-sm sm:text-base w-100 leading-relaxed">
+              <p className="text-[#8B8B9F] text-sm sm:text-base leading-relaxed">
                 Easily launch live assignments, quizzes, and
-                <br /> tests. Student results are automatically entered in{" "}
-                <br />
+                <br className="hidden md:block" /> tests. Student results are
+                automatically entered in <br className="hidden md:block" />
                 the online gradebook.
               </p>
             </div>
@@ -165,14 +169,15 @@ export default function FeaturesUI() {
         <div className={`${CONTAINER} ${ROW}`}>
           {/* Left — text */}
           <div className="w-full text-center md:text-left">
-            <h3 className="text-2xl w-80 sm:text-3xl font-bold leading-snug mb-8">
+            <h3 className="text-2xl sm:text-3xl font-bold leading-snug mb-8">
               <span className="text-[#F48C06]">Class Management </span>
               <span className="text-[#2F327D]">Tools For Educators</span>
             </h3>
-            <p className="text-[#8B8B9F] w-100 text-sm sm:text-base">
-              Class provides tolls to help run and manage the class such as
-              Class Roaster,Attendence and more. With the Gradebook,teachers can
-              review and grade tests and quizzes in real-time.
+            <p className="text-[#8B8B9F] text-sm sm:text-base">
+              Class provides tolls to help run and manage the class <br /> such
+              as Class Roaster,Attendence and more. With the <br />{" "}
+              Gradebook,teachers can review and grade tests and <br /> quizzes
+              in real-time.
             </p>
           </div>
 
@@ -211,9 +216,10 @@ export default function FeaturesUI() {
               <br className="hidden sm:block" />
               <span className="text-[#F48C06]">Discussions</span>
             </h3>
-            <p className="text-[#8B8B9F] text-sm sm:text-base leading-relaxed max-w-md mx-auto md:mx-0 w-95">
-              Teachers and teacher assistants can talk with <br /> students
-              privately without leaving the Zoom environment.
+            <p className="text-[#8B8B9F] text-sm sm:text-base leading-relaxed max-w-md mx-auto md:mx-0">
+              Teachers and teacher assistants can talk with{" "}
+              <br className="hidden md:block" /> students privately without
+              leaving the Zoom <br /> environment.
             </p>
           </div>
         </div>

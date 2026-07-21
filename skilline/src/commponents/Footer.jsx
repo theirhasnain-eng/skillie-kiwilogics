@@ -1,5 +1,4 @@
 import { useState } from "react";
-import { Link } from "react-router-dom";
 
 export default function Footer() {
   const [email, setEmail] = useState("");
@@ -54,17 +53,17 @@ export default function Footer() {
 
         {/* Bottom links */}
         <div className="flex flex-wrap items-center justify-center gap-6 text-lg text-gray-300 mt-20 font-normal">
-          <Link to="/careers" className="hover:text-white transition">
+          <a href="#about" className="hover:text-white transition">
             Careers
-          </Link>
+          </a>
           <hr className="h-6 w-0.5 bg-[#434461] " />
-          <Link to="/privacy" className="hover:text-white transition">
+          <a href="#about" className="hover:text-white transition">
             Privacy Policy
-          </Link>
+          </a>
           <hr className="h-6 w-0.5 bg-[#434461] " />
-          <Link to="/terms" className="hover:text-white transition">
+          <a href="#about" className="hover:text-white transition">
             Terms & Conditions
-          </Link>
+          </a>
         </div>
 
         <p className="text-lg font-normal tracking-wider mt-7 text-gray-300">

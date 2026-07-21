@@ -1,13 +1,14 @@
-import { Link } from "react-router-dom";
-import instructor from "../assets/pics/instructure.jpg";
 import { Play } from "lucide-react";
-import students from "../assets/pics/students.jpg";
-import classroomImg from "../assets/pics/teacher.jpg";
+
+import { classroomImg, instructore, students } from "../assets/pics";
 
 export default function About() {
   return (
     <>
-      <section className="bg-[#FFFFFF] px-6 md:px-16 lg:px-20 py-16 sm:py-20 -mt-15">
+      <section
+        className="bg-[#FFFFFF] px-6 md:px-16 lg:px-20 py-16 sm:py-20 -mt-15 "
+        id="about"
+      >
         <div className="max-w-5xl mx-auto text-center">
           {/* Heading */}
           <h2 className="text-2xl sm:text-3xl font-bold mb-4">
@@ -26,7 +27,7 @@ export default function About() {
             {/* For Instructors */}
             <div className="relative rounded-2xl overflow-hidden w-full max-w-md h-[280px] sm:h-[300px] lg:h-[300px] group">
               <img
-                src={instructor}
+                src={instructore}
                 alt="Instructor teaching a class"
                 className="absolute inset-0 w-full h-full object-cover"
               />
@@ -36,12 +37,12 @@ export default function About() {
                 <h3 className="text-[#FFFFFF] text-lg sm:text-xl font-bold tracking-wide">
                   FOR INSTRUCTORS
                 </h3>
-                <Link
-                  to="/instructors"
+                <a
+                  href="#signup"
                   className="inline-flex items-center justify-center px-6 py-2.5 rounded-full border border-[#FFFFFF] text-[#FFFFFF] text-sm font-medium hover:bg-white hover:text-[#1E1B4B] transition"
                 >
                   Start a class today
-                </Link>
+                </a>
               </div>
             </div>
 
@@ -58,12 +59,12 @@ export default function About() {
                 <h3 className="text-white text-lg sm:text-xl font-bold tracking-wide">
                   FOR STUDENTS
                 </h3>
-                <Link
-                  to="/students"
+                <a
+                  href="#signup"
                   className="inline-flex items-center justify-center px-6 py-2.5 rounded-full bg-[#28AFDA] text-white text-sm font-semibold hover:bg-[#1BA9C1] transition"
                 >
                   Enter access code
-                </Link>
+                </a>
               </div>
             </div>
           </div>
@@ -83,10 +84,11 @@ export default function About() {
               <span className="text-[#F48C06]">you can do with Skilline</span>
             </h2>
 
-            <p className="text-gray-500 text-sm sm:text-base leading-relaxed mb-6 max-w-sm mx-auto md:mx-0">
-              Skilline's school management software helps traditional and online
-              schools manage scheduling, attendance, payments and virtual
-              classrooms all in one secure cloud-based system.
+            <p className="text-gray-500 text-sm sm:text-base leading-relaxed mb-6  mx-auto md:mx-0">
+              Skilline's school management software helps traditional <br /> and
+              online schools manage scheduling, attendance,
+              <br /> payments and virtual classrooms all in one secure <br />{" "}
+              cloud-based system.
             </p>
 
             <a
