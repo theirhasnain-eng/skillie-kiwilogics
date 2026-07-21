@@ -54,7 +54,7 @@ export default function Blogs() {
       <div className={CONTAINER}>
         {/* Heading */}
         <div className="text-center mb-20 sm:mb-16">
-          <h2 className="text-2xl sm:text-3xl font-bold mb-3 text-[#2F327D]">
+          <h2 className="text-2xl sm:text-3xl font-semibold mb-3 text-[#2F327D]">
             Lastest News and Resources
           </h2>
           <p className="text-[#696984] text-sm sm:text-base">

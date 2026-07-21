@@ -12,10 +12,16 @@ import press from "./press.jpg"
 import laptop from "./laptop.jpg"
 import blackboard from "./blackboard.jpg"
 import investor from "./investor.jpg"
+import image from "./images.jpg"
+import image1 from "./images-1.jpg"
+
 
 
 export {
   classroomImg,
+  image,
+  image1,
+  
   investor,
   press,
   blackboard,
