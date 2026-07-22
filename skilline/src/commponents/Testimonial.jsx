@@ -74,7 +74,7 @@ export default function Testimonial() {
   };
 
   return (
-    <section className={`bg-white ${SECTION_PADDING}`}>
+    <section className={`bg-[#FFFFFF] ${SECTION_PADDING} `} id="testimonial">
       <div
         className={`${CONTAINER} grid grid-cols-1 lg:grid-cols-2 items-center gap-12 lg:gap-16`}
       >
@@ -133,7 +133,7 @@ export default function Testimonial() {
 
           {/* Quote card - overlapping bottom */}
           {/* Quote card - overlapping bottom */}
-          <div className="absolute -bottom-25 w-80 lg:w-130 md:w-110 sm:w-80  left-4 right-4 sm:left-10 sm:right-0 bg-white rounded-2xl shadow-[0_20px_50px_-12px_rgba(0,0,0,0.15)] p-6">
+          <div className="absolute -bottom-25 w-80 lg:w-130 md:w-110 sm:w-75  left-4 right-4 sm:left-10 sm:right-0 bg-white rounded-2xl shadow-[0_20px_50px_-12px_rgba(0,0,0,0.15)] p-6">
             <p className="text-sm text-gray-500 leading-relaxed mb-5">
               "{active.quote}"
             </p>

@@ -19,8 +19,8 @@ export default function Footer() {
             Skilline
           </div> */}
           <a href="#hero">
-            <span className="font-medium text-3xl tracking-wider z-4 p-1  ">
-              <div className="absolute   h-12 w-12 rotate-45 border-2 border-[#65DAFF]  z-1 rounded "></div>
+            <div className="absolute   h-12 w-12 rotate-45 border-2 border-[#65DAFF]  rounded "></div>
+            <span className="font-medium text-3xl tracking-wider  p-1  ">
               Skilline
             </span>
           </a>
