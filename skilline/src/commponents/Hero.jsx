@@ -1,9 +1,7 @@
 import { Play, BarChart3, Bell, CheckCircle2 } from "lucide-react";
 import { FileText, Calendar, Users } from "lucide-react";
 
-import { pic } from "../assets/pics.js";
-
-const companies = ["Google", "NETFLIX", "airbnb", "amazon", "facebook", "Grab"];
+import { pic, company } from "../assets/pics.js";
 
 const features = [
   {
@@ -87,14 +85,15 @@ export default function Hero() {
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-6 sm:gap-x-12">
-            {companies.map((name) => (
+            <img src={company} />
+            {/* {companies.map((name) => (
               <span
                 key={name}
                 className="text-xl sm:text-2xl font-bold text-[#C8C8DC] tracking-wide select-none"
               >
                 {name}
               </span>
-            ))}
+            ))} */}
           </div>
         </div>
       </section>

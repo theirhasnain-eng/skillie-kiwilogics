@@ -14,14 +14,23 @@ import blackboard from "./blackboard.jpg"
 import investor from "./investor.jpg"
 import image from "./images.jpg"
 import image1 from "./images-1.jpg"
+import logo1 from "./image2.png"
+import logo2 from "./image3.png"
+import logo3 from "./image5.png"
+import logo4 from "./image6.png"
+import company from "./companies.png"
 
 
 
 export {
   classroomImg,
   image,
+  company,
   image1,
-  
+  logo1,
+  logo2,
+  logo3,
+  logo4,
   investor,
   press,
   blackboard,

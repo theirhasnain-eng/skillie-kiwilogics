@@ -73,14 +73,17 @@ export default function About() {
       <section className={`bg-white ${SECTION_PADDING}`}>
         <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 items-center gap-10 lg:gap-16">
           <div className="relative w-full max-w-lg mx-auto lg:mx-0 text-center lg:text-left px-2">
-            <div className="hidden sm:block absolute -top-2 left-4 lg:left-0 w-9 h-9 rounded-full bg-[#F4B767]/15" />
+            <div className="relative mb-4 sm:mb-5">
+              {/* Decorative circle - sits behind the text */}
+              <div className="absolute lg:top-0 lg:-left-2 md:left-11 sm:left-11  w-10 h-10 rounded-full bg-[#F4B767] z-0" />
 
-            <h2 className="text-xl sm:text-2xl lg:text-3xl font-medium leading-snug mb-4 sm:mb-5">
-              <span className="text-[#2F327D]">
-                Everything you can do in a physical classroom,
-              </span>{" "}
-              <span className="text-[#F48C06]">you can do with Skilline</span>
-            </h2>
+              <h2 className="relative z-10 text-xl sm:text-2xl lg:text-3xl font-medium leading-snug">
+                <span className="text-[#2F327D]">
+                  Everything you can do in a physical classroom,
+                </span>{" "}
+                <span className="text-[#F48C06]">you can do with Skilline</span>
+              </h2>
+            </div>
 
             <p className="text-gray-500 text-sm sm:text-base leading-relaxed mb-6 max-w-md mx-auto lg:mx-0">
               Skilline&apos;s school management software helps traditional and
@@ -89,7 +92,7 @@ export default function About() {
             </p>
 
             <a
-              href="#features"
+              href="#integration"
               className="inline-block text-sm font-semibold text-[#1E1B4B] underline underline-offset-4 hover:text-[#F97316] transition"
             >
               Learn more
@@ -113,7 +116,7 @@ export default function About() {
                 >
                   <Play
                     size={18}
-                    className="text-[#1E1B4B] fill-[#1E1B4B] ml-0.5"
+                    className="text-[#23BDEE] fill-[#23BDEE] ml-0.5"
                   />
                 </button>
               </div>

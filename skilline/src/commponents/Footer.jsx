@@ -11,14 +11,19 @@ export default function Footer() {
   };
 
   return (
-    <footer className="bg-[#252641] text-white px-6 md:px-16 lg:px-20 py-16 ">
+    <footer className="bg-[#252641] text-white px-6 md:px-16 lg:px-20 pt-20 pb-10">
       <div className="max-w-3xl mx-auto text-center">
         {/* Logo */}
         <div className="flex items-center justify-center gap-4 mb-2">
           {/* <div className=" fixed w-12 h-12 border-2    border-blue-300">
             Skilline
           </div> */}
-          <span className="font-medium text-3xl tracking-wider">Skilline</span>
+          <a href="#hero">
+            <span className="font-medium text-3xl tracking-wider z-4 p-1  ">
+              <div className="absolute   h-12 w-12 rotate-45 border-2 border-[#65DAFF]  z-1 rounded "></div>
+              Skilline
+            </span>
+          </a>
           <hr className="h-10 w-0.5 bg-[#434461]" />
           <p className="text-lg text-start font-medium  w-35  tracking-wider">
             Virtual Class for Zoom

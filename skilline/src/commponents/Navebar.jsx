@@ -9,8 +9,10 @@ export default function Navebar() {
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 flex items-center justify-end gap-6 lg:gap-10 py-6 px-6 md:px-10 lg:px-24 bg-[#FFF3E4]">
       {/* Logo */}
+
       <a href="#hero" className="flex items-center gap-2 mr-auto flex-shrink-0">
-        <span className="font-bold text-lg text-[#113C49] whitespace-nowrap">
+        <div className="absolute h-10 w-10 rotate-45 bg-[#65DAFF] z-1 rounded"></div>
+        <span className="font-bold text-2xl text-[#113C49] whitespace-nowrap z-4 p-1">
           Skilline
         </span>
       </a>
@@ -24,7 +26,7 @@ export default function Navebar() {
           Home
         </a>
         <a
-          href="#about"
+          href="#features"
           className="text-sm font-medium tracking-wider text-[#404055] hover:text-[#F48C06] transition whitespace-nowrap"
         >
           Careers
