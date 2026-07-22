@@ -114,7 +114,7 @@ export default function Testimonial() {
           <div className="absolute -left-3 top-6 bottom-6 w-4 rounded-full bg-[#F97362] -z-10" />
 
           {/* Main image */}
-          <div className="relative rounded-3xl overflow-hidden bg-[#A9D8E8] h-[340px] sm:h-[380px]">
+          <div className="relative rounded-3xl overflow-hidden w-70 bg-[#A9D8E8] h-[340px] sm:h-[380px]">
             <img
               src={active.image}
               alt={active.name}
@@ -133,7 +133,7 @@ export default function Testimonial() {
 
           {/* Quote card - overlapping bottom */}
           {/* Quote card - overlapping bottom */}
-          <div className="absolute -bottom-25 w-80 lg:w-130 md:w-110 sm:w-75  left-4 right-4 sm:left-10 sm:right-0 bg-white rounded-2xl shadow-[0_20px_50px_-12px_rgba(0,0,0,0.15)] p-6">
+          <div className="absolute -bottom-25 w-70 lg:w-130 md:w-110   left-4 right-4 sm:left-10 sm:right-0 bg-white rounded-2xl shadow-[0_20px_50px_-12px_rgba(0,0,0,0.15)] p-6">
             <p className="text-sm text-gray-500 leading-relaxed mb-5">
               "{active.quote}"
             </p>
