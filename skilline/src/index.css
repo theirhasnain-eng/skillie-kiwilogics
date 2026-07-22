@@ -3,3 +3,9 @@
 html {
   scroll-behavior: smooth;
 }
+@theme {
+  --font-poppins: "Poppins", sans-serif;
+}
+body {
+  font-family: "Poppins", sans-serif;
+}
